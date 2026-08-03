@@ -18,7 +18,9 @@ Applications to install on a fresh machine, with direct links to their websites 
 - [Homebrew](https://brew.sh/) — Package manager for macOS.
 - [Oh My Zsh](https://ohmyz.sh/) — Framework for managing Zsh configuration (install via `brew install oh-my-zsh`).
 - [GitHub CLI](https://cli.github.com/) — GitHub command line tool (install via `brew install gh`).
+- [NVM](https://github.com/nvm-sh/nvm) — Node version manager (install via `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash`).
 - [OpenCode](https://opencode.ai/) — AI coding agent (install via `brew install opencode`).
 - [Google Chrome](https://www.google.com/chrome/) — Web browser.
 - [Raycast](https://www.raycast.com/) — Productivity launcher for macOS.
-- [VSCode](https://code.visualstudio.com/) — Code editor.
+- [VSCode](https://code.visualstudio.com/) — Code editor. To open it from the terminal, press `Cmd+Shift+P` and run "Shell Command: Install 'code' command in PATH", then restart your terminal.
+- [FiraCode Nerd Font](https://www.nerdfonts.com/font-downloads) — Code font with icons (install via `brew install --cask font-firacode-nerd-font`).
