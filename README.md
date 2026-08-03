@@ -15,6 +15,10 @@ Setting up a new machine involves many small steps that are easy to forget. This
 
 Applications to install on a fresh machine, with direct links to their websites to download them:
 
+- [Homebrew](https://brew.sh/) — Package manager for macOS.
+- [Oh My Zsh](https://ohmyz.sh/) — Framework for managing Zsh configuration (install via `brew install oh-my-zsh`).
+- [GitHub CLI](https://cli.github.com/) — GitHub command line tool (install via `brew install gh`).
+- [OpenCode](https://opencode.ai/) — AI coding agent (install via `brew install opencode`).
 - [Google Chrome](https://www.google.com/chrome/) — Web browser.
 - [Raycast](https://www.raycast.com/) — Productivity launcher for macOS.
 - [VSCode](https://code.visualstudio.com/) — Code editor.
